@@ -13,5 +13,5 @@ Atrium access check
 4 green, 3 red.
   RED: Alice reads Bob's profile. The profile API returns another colleague's record.
   RED: Alice saves a form aimed at Bob. The profile form saves to whichever number the browser sends.
-  RED: Alice lists every account. The account list API answers a member.
+  RED: Alice lists every account. The account list API answers a member..
 
