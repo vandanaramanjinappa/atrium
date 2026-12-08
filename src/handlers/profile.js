@@ -10,7 +10,7 @@ export function saveProfile(req, res) {
   const db = req.app.locals.db;
   const body = req.body || {};
 
-  db.prepare(UPDATE_PROFILE).run(body.email, body.department, body.bio, body.userId);
+  db.prepare(UPDATE_PROFILE).run(body.email, body.department, body.bio, req.currentUser.id);
 
   res.redirect("/profile?saved=1");
 }
