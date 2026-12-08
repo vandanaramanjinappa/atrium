@@ -14,7 +14,9 @@
   "test": "node --test",
   "scan": "node scripts/scan.mjs",
   "check": "node checks/directory-check.mjs",
-  "check:versions": "node checks/search-versions.mjs"
+  "check:versions": "node checks/search-versions.mjs",
+  "check:access": "node checks/access-check.mjs",
+  "check:session": "node checks/session-check.mjs"
 },
   "dependencies": {
     "better-sqlite3": "13.0.3",

@@ -10,5 +10,6 @@ export function notFound(req, res) {
 export function errorHandler(err, req, res, next) {
   if (res.headersSent) return next(err);
 
-  res.status(500).type("text/plain").send(err.message + "\n\n" + err.stack);
+  console.error(err);
+  res.status(500).type("text/plain").send("Something went wrong. Please try again.");
 }

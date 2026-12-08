@@ -1,0 +1,15 @@
+﻿
+Atrium session check
+
+  Check                                 Expected          Got                       Result
+  Where the session key comes from      the environment   the environment           GREEN
+  Atrium started with no key            refuses to start  refuses to start          GREEN
+  Cookie: HttpOnly                      on                on                        GREEN
+  Cookie: SameSite                      Lax or Strict     Lax or Strict             GREEN
+  Alice signs in and opens /dashboard   works             works                     GREEN
+  A failed request shows                a short message   a short message           GREEN
+
+6 green, 0 red.
+
+Secure is left off: Atrium runs on local HTTP, where a Secure cookie stops sign-in.
+
