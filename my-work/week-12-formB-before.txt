@@ -1,0 +1,15 @@
+﻿
+Atrium access check
+
+  Check                             Expected        Got                     Result
+  Alice reads her own profile       allowed         allowed                 GREEN
+  Bob reads his own profile         allowed         allowed                 GREEN
+  Alice reads Bob's profile         refused         refused                 GREEN
+  Not signed in, reads a profile    refused (401)   refused (401)           GREEN
+  Alice saves a form aimed at Bob   Bob unchanged   Bob's profile changed   RED
+  Alice lists every account         refused         refused                 GREEN
+  Morgan lists every account        allowed         allowed                 GREEN
+
+6 green, 1 red.
+  RED: Alice saves a form aimed at Bob. The profile form saves to whichever number the browser sends.
+
